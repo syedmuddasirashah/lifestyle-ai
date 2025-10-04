@@ -1,0 +1,12 @@
+
+:root { --bg:#f9f9f9; --card:#fff; --accent:#0ea5a4; --text:#0f172a; }
+html,body,#__next { height:100%; }
+body { margin:0; font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); color:var(--text); }
+.container { max-width:900px; margin:24px auto; padding:16px; }
+.card { background:var(--card); padding:16px; border-radius:8px; box-shadow:0 6px 18px rgba(2,6,23,0.08); }
+input, select, button, textarea { font-family:inherit; font-size:16px; }
+label { font-weight:600; display:block; margin-top:12px; }
+input[type=number], input[type=text], select, textarea { width:100%; padding:10px; margin-top:6px; border:1px solid #e6e6e6; border-radius:6px; box-sizing:border-box; }
+button { margin-top:14px; padding:10px 14px; border-radius:8px; border:0; background:var(--accent); color:white; cursor:pointer; }
+.results { margin-top:16px; }
+.meal-day { border:1px dashed #e8e8e8; padding:10px; border-radius:6px; margin-top:8px; background:#fcfcff; }
